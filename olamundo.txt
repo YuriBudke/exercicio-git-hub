@@ -1,6 +1,0 @@
-"Olá, mundo!"
-
-Comidas favoritas:
-1- Pizza
-2- Lasanha
-3- Pastel
